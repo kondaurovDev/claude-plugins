@@ -1,0 +1,15 @@
+{
+  "name": "career",
+  "description": "Fill your Career profile by talking, see your saved vacancies against it, and have a resume written for one of them: Claude writes it from your own facts by the app's rules, the app prints it and keeps it.",
+  "author": {
+    "name": "AK"
+  },
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Career key",
+      "description": "Made in the Career app: Settings → Claude → Create a key.",
+      "sensitive": true
+    }
+  }
+}

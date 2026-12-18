@@ -1,0 +1,13 @@
+{
+  "name": "kondaurov",
+  "owner": { "name": "AK" },
+  "description": "Plugins for the apps at kondaurov.dev",
+  "plugins": [
+    {
+      "name": "career",
+      "source": "./career",
+      "description": "Fill your Career profile by talking, see your saved vacancies against it, and have a resume written for one of them from your own facts.",
+      "category": "productivity"
+    }
+  ]
+}

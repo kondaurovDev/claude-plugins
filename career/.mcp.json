@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "career": {
+      "type": "http",
+      "url": "https://career.kondaurov.dev/api/career/mcp",
+      "headers": { "x-api-key": "${user_config.api_key}" }
+    }
+  }
+}
