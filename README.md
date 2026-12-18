@@ -20,3 +20,7 @@ claude plugin install career@kondaurov
 
 Each plugin's folder is published from its app's own repository: changes are made there,
 not here.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
