@@ -57,6 +57,16 @@ hold the rules of every call; this is how to hold the conversation.
 - Promise what the app will do with their profile beyond what it says.
 - Write or change a resume here: that is the `resume` skill's.
 
+## Putting the profile right
+
+- A fact that reads wrong: `places` with the place's id lists its facts; ask the person to
+  say the whole of it again as it should be, and send that with `fact` and the fact's id.
+  A correction alone («not 30, 40») would lose the rest of what they said.
+- Their contacts, the education lines, a key result, the group a skill prints in: `profile`
+  shows them and changes one a call, on their word. Education is sent whole — every line
+  that stays.
+- Taking a place, a fact or a section away is done in the app: say so.
+
 ## When a call fails
 
 - A refusal is in the app's words: pass it on as it is.
