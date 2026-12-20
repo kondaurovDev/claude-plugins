@@ -1,0 +1,10 @@
+{
+  "name": "simdeck",
+  "description": "Go through live web pages in a real browser driven by simdeck — a Chrome window you can watch, or Safari in the iOS simulator: click, fill, run JavaScript, read what scripts built. Needs the simdeck command on a Mac.",
+  "author": {
+    "name": "AK"
+  },
+  "homepage": "https://github.com/kondaurovDev/simdeck",
+  "repository": "https://github.com/kondaurovDev/simdeck",
+  "license": "MIT"
+}

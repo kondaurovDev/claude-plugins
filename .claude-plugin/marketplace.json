@@ -1,13 +1,21 @@
 {
   "name": "kondaurov",
-  "owner": { "name": "AK" },
-  "description": "Plugins for the apps at kondaurov.dev",
+  "owner": {
+    "name": "AK"
+  },
+  "description": "Plugins for the apps at kondaurov.dev and the author's open-source tools",
   "plugins": [
     {
       "name": "career",
       "source": "./career",
       "description": "Fill your Career profile by talking, see your saved vacancies against it, and have a resume written for one of them from your own facts.",
       "category": "productivity"
+    },
+    {
+      "name": "simdeck",
+      "source": "./simdeck",
+      "description": "Go through live web pages in a real browser driven by simdeck — a Chrome window you can watch, or Safari in the iOS simulator: click, fill, run JavaScript, read what scripts built. Needs the simdeck command on a Mac.",
+      "category": "development"
     }
   ]
 }

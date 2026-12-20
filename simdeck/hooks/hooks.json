@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "command -v simdeck >/dev/null 2>&1 || echo 'The simdeck plugin is on, but the simdeck command is not installed on this Mac: its skills cannot run. When a page or the simulator is needed, tell the person and offer: brew install --cask kondaurovDev/tap/simdeck (or npm i -g simdeck-cli).'"
+          }
+        ]
+      }
+    ]
+  }
+}
