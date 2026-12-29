@@ -14,8 +14,12 @@ With the plugin you do the talking part in Claude:
   app's rules and your own, prints it as the app prints, has it checked by a reviewer that
   did not write it, shows you the pages, and saves it under the vacancy on your yes.
 
-The app keeps every wording, check and rule: the plugin is the connector to it, four
-short skills and the reviewer. What Claude writes a resume or a post by comes from the app each
+- **Have your saved vacancies read again.** Claude reads each posting by the app's rules of
+  today and saves the reading under its vacancy; the app keeps only the lines that stand in
+  the posting's own text.
+
+The app keeps every wording, check and rule: the plugin is the connector to it, five
+short skills, the reviewer and the reader. What Claude writes a resume or a post by comes from the app each
 time, so it changes without a new version of the plugin.
 
 ## Install
@@ -47,7 +51,10 @@ Career. The key goes in when it is asked for, or in the plugin's Connectors tab 
 | `skills/vacancies/`          | The saved vacancies, one against the profile                           |
 | `skills/resume/`             | A resume for one vacancy: sends to the app for the rules and the steps |
 | `skills/post/`               | A post for a feed: sends to the app for the rules and the steps        |
+| `skills/reread/`             | Saved vacancies read again: three shown first, the rest by readers     |
 | `agents/resume-reviewer.md`  | Checks that resume without the writer's reasons                        |
+| `agents/posting-reader.md`   | Reads a few saved vacancies again, each in a window of its own         |
 
-The reviewer runs in Claude Code and in Cowork; chat on the web and on the phone has no
-agents, and there the writer checks the resume itself and says so.
+The reviewer and the reader run in Claude Code and in Cowork; chat on the web and on the
+phone has no agents, and there the writer checks the resume itself and says so, and
+vacancies are read again a few in a conversation.
