@@ -20,8 +20,8 @@ claude plugin install simdeck@kondaurov
 **claude.ai**: Customize → Plugins → Add → Add marketplace, `kondaurovDev/claude-plugins`;
 «Sync automatically» keeps the plugins current.
 
-career's folder is published here from its app's repository: changes to it are made there,
-not here. simdeck's is made here; for its commands it sends Claude to simdeck's own help.
+Both plugins are edited here. What career writes a resume or a post by comes from the app
+each time; for simdeck's commands Claude is sent to simdeck's own help.
 
 ## License
 
