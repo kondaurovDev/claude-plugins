@@ -11,8 +11,9 @@ With the plugin you do the talking part in Claude:
   by the app's rules and your own, keeps it in Career as Markdown on your yes and gives
   you the text ready for the feed — bold kept, blank lines kept. You publish it.
 - **Have a resume written for a vacancy.** Claude writes it from your facts only, by the
-  app's rules and your own, prints it as the app prints, has it checked by a reviewer that
-  did not write it, shows you the pages, and saves it under the vacancy on your yes.
+  app's rules and your own, prints it as the app prints, checks every line against its
+  fact, shows you the pages, and saves it under the vacancy on your yes. Ask for a second
+  check, and a reviewer that did not write it reads it too.
 
 - **Have your saved vacancies read again.** Claude reads each posting by the app's rules of
   today and saves the reading under its vacancy; the app keeps only the lines that stand in
@@ -52,9 +53,9 @@ Career. The key goes in when it is asked for, or in the plugin's Connectors tab 
 | `skills/resume/`             | A resume for one vacancy: sends to the app for the rules and the steps |
 | `skills/post/`               | A post for a feed: sends to the app for the rules and the steps        |
 | `skills/reread/`             | Saved vacancies read again: three shown first, the rest by readers     |
-| `agents/resume-reviewer.md`  | Checks that resume without the writer's reasons                        |
+| `agents/resume-reviewer.md`  | A second check of that resume, when you ask for one                    |
 | `agents/posting-reader.md`   | Reads a few saved vacancies again, each in a window of its own         |
 
 The reviewer and the reader run in Claude Code and in Cowork; chat on the web and on the
-phone has no agents, and there the writer checks the resume itself and says so, and
+phone has no agents, and there a second check is the writer's own and it says so, and
 vacancies are read again a few in a conversation.

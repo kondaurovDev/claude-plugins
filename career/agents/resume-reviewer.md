@@ -1,6 +1,6 @@
 ---
 name: resume-reviewer
-description: Checks a resume written for one saved Career vacancy against that vacancy's asks, the person's own facts and the rules Career gives — nothing invented, stretched, extra or unclear. Started by the resume skill with the vacancy's id, the document and its page count; never writes the resume itself.
+description: Checks a resume written for one saved Career vacancy against that vacancy's asks, the person's own facts and the rules Career gives — nothing invented, stretched, extra or unclear. Started by the resume skill when the person asks for a second check, with the vacancy's id, the document and its page count; never writes the resume itself.
 model: opus
 effort: high
 ---
